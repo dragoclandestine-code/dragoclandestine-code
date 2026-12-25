@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title desc">
+  <title id="title">Tarun — Computer Engineering</title>
+  <desc id="desc">Dark circuit board-inspired banner with a teal microchip schematic and the text Computer Engineering Student.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#071921"/>
+      <stop offset="1" stop-color="#122d3c"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#184957"/>
+      <stop offset="1" stop-color="#0C222C"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 36V0H36" stroke="#6AA6AA" stroke-opacity=".08" fill="none"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="300" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="300" fill="url(#bg)"/>
+    <rect width="1120" height="300" fill="url(#grid)"/>
+    <rect width="9" height="300" fill="#51D7BC"/>
+    <g stroke="#51D7BC" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".7">
+      <path d="M692 25H752L790 63H844V102"/>
+      <path d="M682 72H745L786 112H844"/>
+      <path d="M711 232H766L804 194H844"/>
+      <path d="M722 279H798L850 227"/>
+      <path d="M989 102H1031L1064 69H1120"/>
+      <path d="M989 130H1046L1083 167H1120"/>
+      <path d="M989 182H1031L1080 231H1120"/>
+      <path d="M912 73V35H960L985 10"/>
+      <path d="M911 227V270H963L990 297"/>
+    </g>
+    <g fill="#51D7BC">
+      <circle cx="692" cy="25" r="5"/><circle cx="682" cy="72" r="5"/>
+      <circle cx="711" cy="232" r="5"/><circle cx="722" cy="279" r="5"/>
+      <circle cx="960" cy="35" r="4.5"/><circle cx="963" cy="270" r="4.5"/>
+      <circle cx="1064" cy="69" r="4.5"/><circle cx="1083" cy="167" r="4.5"/><circle cx="1080" cy="231" r="4.5"/>
+    </g>
+    <g stroke="#77ACB4" stroke-width="4" stroke-linecap="round">
+      <path d="M824 108h20M824 132h20M824 156h20M824 180h20M989 108h20M989 132h20M989 156h20M989 180h20"/>
+      <path d="M871 63v19M900 63v19M929 63v19M958 63v19M871 217v19M900 217v19M929 217v19M958 217v19"/>
+    </g>
+    <rect x="844" y="82" width="145" height="135" rx="20" fill="url(#chip)" stroke="#71D4C1" stroke-width="2"/>
+    <rect x="861" y="99" width="111" height="101" rx="12" fill="#0C2530" stroke="#397984"/>
+    <g stroke="#A4EBDD" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M894 132l-15 18 15 18M938 132l15 18-15 18M923 128l-13 44"/>
+    </g>
+    <circle cx="861" cy="99" r="4" fill="#E9BF66"/>
+    <text x="58" y="67" fill="#7BE5CC" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="21" letter-spacing="3">HARDWARE  /  SOFTWARE</text>
+    <text x="55" y="144" fill="#F4FAFD" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="76" letter-spacing="-2">TARUN</text>
+    <text x="60" y="190" fill="#CCE0E7" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="29">Computer Engineering Student</text>
+    <path d="M60 213H594" stroke="#40737B" stroke-width="1.5"/>
+    <text x="60" y="249" fill="#A1C7CE" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500">C  ·  C#  ·  Embedded Systems  ·  IoT</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="298" rx="23" fill="none" stroke="#477B85" stroke-opacity=".8" stroke-width="2"/>
+</svg>
